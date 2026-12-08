@@ -1,5 +1,5 @@
 # EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
+## DATE:15-11-2026
 
 ## AIM: 
 To create the solid model from given drawing and section the solid model
@@ -11,38 +11,62 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1. Open Autodesk Fusion 360 and start a new design. Pick the 
+Front view (XY plane) and click Create Sketch.
+<img width="782" height="485" alt="image" src="https://github.com/user-attachments/assets/8de8c528-b645-413a-b2ef-77d3b3dc5855" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
+2. Draw a vertical construction line passing through the origin. This 
+will be the glass’s central axis.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+3. To the left of that axis, draw a vertical line 1.501 long. From its 
+bottom end, draw a horizontal line 1.366 long heading left.
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
+4. Next, draw another vertical line to the left of the first one. This 
+sets the thickness of the stem.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+5. Using Sketch Dimension, set the horizontal gap between the two 
+vertical lines to 0.123.
+<img width="786" height="392" alt="image" src="https://github.com/user-attachments/assets/3d52593e-edc5-4e63-af0e-71b28c8b465e" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
+6. Draw a second line above the 1.366 horizontal line and keep it 
+parallel to it. Dimension the distance between them as 0.148, 
+which gives the base its thickness.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+7. Join the lower endpoint to the upper line so the base and stem 
+form one closed shape.
 
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
+8. Find the bowl’s centre point using the diagram’s measurements 
+of 0.721 and 1.986.
 
-7.Use extrude option to convert 3D model from sketch
+9. From that centre, use the Center Diameter Circle tool to draw 
+two concentric circles with radii of 2.113 and 2.261. The 
+difference between them is the 0.148 wall thickness.
+<img width="781" height="318" alt="image" src="https://github.com/user-attachments/assets/0bcd4f2a-8a5e-4054-9b00-b432e88d4bc5" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
+10. Add a reference line, then trim the circles so that only the 
+curved wall of the bowl is left.
 
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
+11. With Sketch Dimension, set the total height of the sketch to 
+3.520. Make sure the profile is fully closed, then click Finish 
+Sketch.
+
+12. Go to Create > Revolve, select the profile, and choose the 
+vertical construction line as the axis. Enter 360° and click OK.
+<img width="702" height="770" alt="image" src="https://github.com/user-attachments/assets/34b73eeb-dbf6-4e86-bb37-a0b1400ae827" />
+
+13. Check the model’s dimensions against the diagram, then save 
+the design using the file name you were given.
+
+14. Switch to the Drawing workspace and create an ISO-standard 
+drawing with Front, Top, and Isometric views. Add the 
+dimensions from the diagram, double-check each view, and save 
+the drawing.
 
 ## INPUT:
-
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
+<img width="657" height="733" alt="image" src="https://github.com/user-attachments/assets/3c26c78a-effc-436c-ae5b-e776ba2587cb" />
 
 ## OUTPUT:
-
+<img width="760" height="540" alt="image" src="https://github.com/user-attachments/assets/2419852b-a1f1-47bc-b6be-4016ee53974e" />
 
 ## RESULT:
 Thus, the cut section for solid model is created.
